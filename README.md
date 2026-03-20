@@ -72,20 +72,8 @@ calculate([1, 2, 3])
 # ValueError: List must contain nine numbers.
 ```
 
-## Project structure
-
-```
-.
-├── mean_var_std.py   # Core logic
-├── main.py           # Manual test runner
-└── README.md
-```
-
 ## Built with
 
 - [Python](https://www.python.org/)
 - [NumPy](https://numpy.org/)
 
-## License
-
-MIT
